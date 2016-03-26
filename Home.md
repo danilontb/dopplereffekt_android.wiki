@@ -1,4 +1,3 @@
-Welcome to the dopplereffekt_android wiki!
 
 System : Android 6.0 + 
 
