@@ -8,3 +8,4 @@ Eine einfache Android App die folgende Aufgaben bewältigt:
 -Eigene Position mit den Adressen aus dem PDF vergleichen.
 -Warnmeldung auslösen, wenn man in die Nähe einer Position, aus dem PDF, sich befindet. 
 
+Illustriert wird das Projekt in der enthaltenen Powerpoint Präsentation. 
