@@ -2,7 +2,6 @@ Welcome to the dopplereffekt_android wiki!
 
 System : Android 6.0 + 
 
-Beschreibung
 Eine einfache Android App die folgende Aufgaben bewältigt: 
 -download von gewissen PDF Dateien. 
 -Inhalt der Dateien extrahieren und speichern. (Die Inhalte sind Adressen)
